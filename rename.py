@@ -3,3 +3,5 @@ class Student(object):
 
 if __name__ == '__main__':
     student = Student()
+
+    student.name = 'Игорь'
